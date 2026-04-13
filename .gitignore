@@ -1,0 +1,5 @@
+"*.pth" 
+"*.exe" 
+"*.pkg" 
+"dist/" 
+"build/" 
